@@ -1,6 +1,6 @@
 # Personal Health Manager
 
-A simple personal health record app with a built-in health agent. The whole app is one file, `index.html`, with no build step and no server.
+A simple personal health record app with a built-in health agent. The app is two files, `index.html` and `medicines.js`, with no build step and no server.
 
 **Website:** https://manjais88.github.io/PersonalHealthManager/
 
@@ -10,6 +10,7 @@ A simple personal health record app with a built-in health agent. The whole app 
 - **Records:** enter lab reports with the range printed on each report, then compare results over time.
 - **Track:** log blood pressure, weight and blood glucose, with charts.
 - **Medicines:** a list of current and stopped medicines. It does not send dose reminders.
+- **Medicine spelling:** a small mistake is corrected to the closest name. When two medicines are close, the app asks which one. When nothing matches, it shows an error, and the customer can still keep the name.
 - **Goals and visits:** weekly goals, plus dates for retests and appointments.
 - **Health agent:** answers from the customer's records, logs readings after confirmation, and understands small spelling mistakes.
 - **Demo:** sample data for a made-up person. Nothing in the demo is saved.
@@ -28,7 +29,11 @@ The copy published on claude.ai uses the customer's Claude account for login and
 
 ## Try it
 
-Open the website, or download `index.html` and open it in a browser. Choose **Create account**, or **Try the demo first**.
+Open the website, or download `index.html` and `medicines.js` into the same folder and open `index.html` in a browser. Choose **Create account**, or **Try the demo first**.
+
+## Medicine names
+
+`medicines.js` holds about 1,500 names. Generic names were checked against the open Indian-Medicine-Dataset (MIT licence). Many Indian brand names are not in the list yet.
 
 ## Safety
 
